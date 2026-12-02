@@ -18,8 +18,18 @@ Offline HTML guide, chapter links, saved reading position, touch scrolling and c
 
 Install JDK 21, Android SDK platform 36 and build-tools 36.0.0. Set `JAVA_HOME` and `ANDROID_HOME`, then run `python3 build.py` for an unsigned APK. To sign, supply `--keystore /path/to/your.keystore` and set `MINISH_KEYSTORE_PASSWORD` in the environment. The owner's signing key is private and is not included. A build signed with another key cannot update an existing installation signed by the owner.
 
-## Current release
+## Current Release
 
 Version 1.0, build 8: original game art with a teal rounded border, ivory keyline and bottom-left document badge. The signed release APK updates installed build 7 with unchanged app code and guide content; only the icon resources and version code changed. Existing reading progress is retained by an in-place install. Previous build 7 is retained privately as a rollback backup.
 
 The source reader was extracted from the owner's shared Walkthroughs project. See [third-party notices](THIRD_PARTY_NOTICES.md) for the separate rights to game artwork and walkthrough content.
+
+## Repository Guide
+
+| Path | Purpose |
+| --- | --- |
+| [src/](src/) | Android guide reader |
+| [assets/](assets/) | Bundled offline walkthrough |
+| [res/](res/) | Android artwork resources |
+| [build.py](build.py) | Local APK build script |
+| [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) | Guide and artwork attribution |
