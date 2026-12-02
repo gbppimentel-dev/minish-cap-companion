@@ -4,6 +4,14 @@ An unofficial offline guide for **The Legend of Zelda: The Minish Cap**, made fo
 
 ![Companion icon](res/drawable/guide_icon.png)
 
+## Screenshots & Previews
+
+Browser-rendered previews of the exact bundled offline guide, at the companion screen layout. These show the reader content rather than an Android device capture; walkthrough images may contain spoilers. Click an image to view it at full size.
+
+<table>
+<tr><td valign="top"><a href="docs/images/reader-preview.jpg"><img src="docs/images/reader-preview.jpg" width="400" alt="Bundled Minish Cap guide with chapter and section navigation"></a><br><b>Chapter Navigation</b></td><td valign="top"><a href="docs/images/walkthrough-preview.jpg"><img src="docs/images/walkthrough-preview.jpg" width="400" alt="Bundled Minish Cap guide text and game reference images"></a><br><b>Illustrated Walkthrough</b></td></tr>
+</table>
+
 ## Install
 
 Download the signed APK from [Releases](https://github.com/gbppimentel-dev/minish-cap-companion/releases). Install over an existing Minish Cap Guide installation to retain reading progress. The existing package name is `dev.gbppimentel.guide.g8c0855a49adbd2d43a8c`; the app label remains **Minish Cap Guide**. Requires Android 8.0 or newer.
